@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Minecraft Krillion](https://minecraftkrillion.net/)** | Name less common answers to seven timed Minecraft trivia prompts to dig toward bedrock. | [▶ Play](https://minecraftkrillion.net/) |
 
 ## 🕹️ Arcade & Classic
 
