@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Schizle](https://schizle.org/)** | Compare illustrated clues with witness reports and spot the one that contradicts the evidence. | [▶ Play](https://schizle.org/) |
 
 ## 🕹️ Arcade & Classic
 
