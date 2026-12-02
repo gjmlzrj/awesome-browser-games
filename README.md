@@ -58,7 +58,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 
 | Game | Description | Play |
 |------|-------------|------|
-| *Coming soon* | | |
+| **[CheckersClub](https://checkersclub.com/)** | Play checkers online, against computer opponents, or through puzzles across American, Spanish, Brazilian, and international 10x10 variants. | [▶ Play](https://checkersclub.com/) |
 
 ## ➕ More Categories
 
