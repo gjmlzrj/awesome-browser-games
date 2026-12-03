@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Puzzle Fern](https://puzzlefern.com/)** | 26 ad-free browser logic, grid, geography, and word puzzles including Nonogram, Hashi, Suguru, and Slitherlink. | [▶ Play](https://puzzlefern.com/) |
 
 ## 🕹️ Arcade & Classic
 
