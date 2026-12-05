@@ -58,6 +58,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 
 | Game | Description | Play |
 |------|-------------|------|
+| **[Dehemoon](https://dehemoon.org/)** | Free-to-play, zero-ad 2.5D medieval strategy MMO (inspired by Travian & Age of Empires) with 10,000+ players, 70+ units, alliances, and a persistent 24/7 world map in 20 languages. | [▶ Play](https://dehemoon.org/) |
 | *Coming soon* | | |
 
 ## ➕ More Categories
