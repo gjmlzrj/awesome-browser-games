@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Daily Caffeine Higher or Lower](https://www.prefecturestea.com/daily-caffeine-quiz)** | Guess which serving of matcha, Japanese tea, bottled tea, or coffee has more caffeine across 5 daily rounds backed by MAFF and USDA data. | [▶ Play](https://www.prefecturestea.com/daily-caffeine-quiz) |
 
 ## 🕹️ Arcade & Classic
 
