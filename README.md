@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Rungaroo](https://www.rungaroo.com/)** | Free daily word ladder: change one letter at a time to get from the start word to the target. | [▶ Play](https://www.rungaroo.com/) |
 
 ## 🕹️ Arcade & Classic
 
