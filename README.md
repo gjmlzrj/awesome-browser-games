@@ -41,6 +41,7 @@ A curated collection of free-to-play browser games — no download required. Pla
 | Game | Description | Play |
 |------|-------------|------|
 | **[Wordle](https://www.nytimes.com/games/wordle/)** | Guess the 5-letter word in 6 tries. The puzzle that took the world by storm. | [▶ Play](https://www.nytimes.com/games/wordle/) |
+| **[Games Like Krillion](https://gameslikekrillion.me/)** | Free rare-answer trivia hub: pick from 14 playable browser games and score higher for rarer valid answers. No download or signup. | [▶ Play](https://gameslikekrillion.me/) |
 
 ## 🕹️ Arcade & Classic
 
